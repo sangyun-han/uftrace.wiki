@@ -25,6 +25,7 @@ $ cd lxc/
 ```
 $ sudo apt-get install automake
 $ sudo apt-get install autotools-dev
+$ sudo apt-get install libcap-dev
 ```
 if occurs some errors, please install these modules
 

@@ -83,6 +83,17 @@ Using uftrace
 $ uftrace lxc-ls
 ```
 
+```
+# If need, install bridge-utils
+$ sudo apt-get install bridge-utils
+$ brctl addbr lxcbr0
+
+# Or
+$ vi /usr/local/var/lib/lxc/my-container/config
+lxc.net.0.type = veth -> lxc.net.0.type = none
+```
+
+
 **Start created, but stopped container**
 ```
 $ sudo lxc-start -n my-container -d

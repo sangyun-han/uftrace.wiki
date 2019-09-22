@@ -26,9 +26,15 @@ $ sudo make install
 
 sudo cp /usr/local/lib/liblxc* /usr/lib/x86_64-linux-gnu
 
-** Download container image(rootfs) and Start container**
+**Download container image(rootfs) and Create a container based on the image**
+Need root permission for controlling LXC system.
 ```
-$ sudo lxc-create -t download -n my-container
+# If you need, please enter this.
+$ sudo su
+```
+
+```
+$ lxc-create -t download -n my-container
 Setting up the GPG keyring
 Downloading the image index
 
@@ -53,4 +59,17 @@ amd64
 ```
 Please enter the desired image information. 
 
+**Check a list of containers**
+```
+$ lxc-ls
+my-container
+```
+Using uftrace
+```
+$ uftrace lxc-ls
+```
 
+**Start created, but stopped container**
+```
+$ sudo lxc-start -n my-container -d
+```

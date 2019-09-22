@@ -1,8 +1,17 @@
 This document is written by @sangyun-han
 
-Environment
-Ubuntu 18.04
+
+**Prerequisite(Environment)**
+```
+$ uname -r
 5.0.0-29-generic
+
+$ lsb_release -a
+Distributor ID:	Ubuntu
+Description:	Ubuntu 18.04.3 LTS
+Release:	18.04
+Codename:	bionic
+```
 
 LXC(LinuX Container) is well-known low level linux container runtime. It used to be a part of Docker runtime, but not now.
 

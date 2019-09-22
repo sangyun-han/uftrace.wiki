@@ -1,5 +1,7 @@
 This document is written by @sangyun-han
 
+## What is LXC?
+LXC(LinuX Container) is well-known low level linux container runtime. It used to be a part of Docker runtime, but not now.
 
 **Prerequisite(Environment)**
 ```
@@ -12,8 +14,6 @@ Description:	Ubuntu 18.04.3 LTS
 Release:	18.04
 Codename:	bionic
 ```
-
-LXC(LinuX Container) is well-known low level linux container runtime. It used to be a part of Docker runtime, but not now.
 
 **1. Download LXC source code**
 ```

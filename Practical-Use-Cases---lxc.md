@@ -24,5 +24,33 @@ $ sudo make install
 ```
 
 
-
 sudo cp /usr/local/lib/liblxc* /usr/lib/x86_64-linux-gnu
+
+** Download container image(rootfs) and Start container**
+```
+$ sudo lxc-create -t download -n my-container
+Setting up the GPG keyring
+Downloading the image index
+
+---
+DIST	RELEASE	ARCH	VARIANT	BUILD
+---
+...
+ubuntu	xenial	amd64	default	20190921_07:42
+ubuntu	xenial	arm64	default	20190921_07:42
+ubuntu	xenial	armhf	default	20190921_08:07
+ubuntu	xenial	i386	default	20190921_07:42
+ubuntu	xenial	ppc64el	default	20190921_07:42
+ubuntu	xenial	s390x	default	20190921_07:42
+---
+
+Distribution:
+ubuntu
+Release:
+xenial
+Architecture:
+amd64
+```
+Please enter the desired image information. 
+
+
